@@ -1,12 +1,13 @@
 # Weather Forecast Dashboard
 
-A Streamlit web application that displays weather forecasts for the next 7 days.
+A Streamlit web application that displays weather forecasts for the next 7 days with interactive Plotly charts.
 
 ## Features
 
 - Search weather forecasts by location
-- Adjustable forecast range (1-7 days)
+- Adjustable forecast range (1-7 days) via slider
 - View different forecast types: Temperature, Precipitation, and Wind Speed
+- Interactive line charts powered by Plotly
 
 ## Setup
 
@@ -26,7 +27,7 @@ A Streamlit web application that displays weather forecasts for the next 7 days.
 
 3. Install dependencies:
    ```
-   pip install streamlit
+   pip install streamlit plotly
    ```
 
 4. Run the app:
@@ -40,3 +41,4 @@ The app will open in your browser at `http://localhost:8501`.
 
 - **Python** - Backend language
 - **Streamlit** - Web framework for data applications
+- **Plotly** - Interactive charting library
